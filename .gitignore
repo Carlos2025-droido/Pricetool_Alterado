@@ -1,0 +1,61 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ======================
+# Ambiente virtual
+# ======================
+venv/
+.venv/
+env/
+ENV/
+
+# ======================
+# PySide6 / Qt
+# ======================
+*.ui.autosave
+*.qmlc
+*.jsc
+*.log
+
+# ======================
+# PyInstaller
+# ======================
+build/
+dist/
+*.spec
+
+# ======================
+# Testes / Coverage
+# ======================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ======================
+# IDEs
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# Variáveis de ambiente
+# ======================
+.env
+.env.*
+
+# ======================
+# Sistema operacional
+# ======================
+# Windows
+Thumbs.db
+desktop.ini
+
+# Linux
+*~
+
+# macOS
+.DS_Store
